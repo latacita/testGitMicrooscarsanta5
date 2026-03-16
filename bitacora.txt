@@ -1,8 +1,11 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Santamaria Rodriguez, Oscar          %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1      Clone                        
+2      Editar Bitacora.txt          
+3      Guardar cambios.
