@@ -14,3 +14,6 @@
 6      Ir a Rama Acción
 7      Crear direccion.txt con direccion
 8      Add
+9      Ira a Rama B
+10     Añadir direccion ciencias en B
+11     Guardar Cambios
