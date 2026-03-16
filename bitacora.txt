@@ -9,3 +9,6 @@
 1      Clone                        
 2      Editar Bitacora.txt          
 3      Guardar cambios.
+9      Ira a Rama B
+10     Añadir direccion ciencias en B
+11     Guardar Cambios
