@@ -9,3 +9,8 @@
 1      Clone                        
 2      Editar Bitacora.txt          
 3      Guardar cambios.
+4      Creada Rama A
+5      Creado rama B
+6      Ir a Rama Acción
+7      Crear direccion.txt con direccion
+8      Add
